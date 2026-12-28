@@ -30,3 +30,7 @@ No usa Gradle. El script comprueba la tabla de códigos, compila y firma `Contro
 - `Main.java`: la pantalla y el envío.
 
 Los códigos coinciden con la tabla pública de [WLED](https://github.com/wled/WLED) (`ir_codes.h`).
+
+## Licencia
+
+[MIT](LICENSE)
