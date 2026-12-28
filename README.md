@@ -7,6 +7,10 @@ App de Android que convierte el teléfono en el control remoto de una tira LED p
 - Foto de fondo y color de la app a elegir.
 - Tres mandos: 24 teclas A, 24 teclas B y 44 teclas.
 
+| Rueda de color | Colores por nombre | Foto de fondo |
+|---|---|---|
+| ![Rueda de color con el turquesa elegido, brillo y efectos](capturas/rueda.png) | ![Botones con los 20 colores y su nombre](capturas/botones.png) | ![La rueda con una imagen de fondo](capturas/fondo.png) |
+
 ## Instalar
 
 Descarga `ControlLED.apk` en el teléfono y ábrelo. Hace falta Android 13 o posterior y un teléfono con emisor infrarrojo.
